@@ -38,9 +38,14 @@ A simple Blazor WebAssembly application for searching movies using the OMDb API.
 
 ## Getting Started
 
-### 1. Clone or Download the Project
+### 1. Clone the Repository
 
-Download the project to your local machine.
+Clone the project to your local machine:
+
+```bash
+git clone https://github.com/samsur/MovieSearchApp.git
+cd MovieSearchApp
+```
 
 ### 2. Configure API Key
 
